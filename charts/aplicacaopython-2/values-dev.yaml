@@ -1,0 +1,5 @@
+replicaCount: 1
+image:
+  repository: mgsantos89/aplicacaopython-2
+  pullPolicy: IfNotPresent
+  tag: aplicacaopython-2-dev-latest
